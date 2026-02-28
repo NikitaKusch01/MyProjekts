@@ -1,0 +1,39 @@
+.panel2{
+    min-height: 100px;
+    background-color: rgb(139, 226, 143);
+    border-radius: 15px;    /*runde Ecken*/
+    margin-bottom: 10px;    /*Abstand nach unten*/
+    display: flex;          /*ermöglicht % angaben für Aufteilung eines panels*/
+}
+
+.projectpicture{
+    background-color: rgb(10, 112, 7);
+    min-height: 100%;
+    width: 15%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    display: flex;
+    justify-content: center;  /* horizontal zentrieren */
+    align-items: center;      /* vertikal zentrieren */
+}
+
+
+
+.projectpanel h3 {
+  margin: 0;
+}
+.projectpanel{
+    /* panel */
+    background-color: rgb(70, 184, 47);
+    min-height: 100%;
+    width: 85%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 100px;
+   
+    /* Überschrift */
+    padding-left: 1%;
+    padding-top: 0.5%;
+    
+}
+
+

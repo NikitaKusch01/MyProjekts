@@ -1,0 +1,43 @@
+.panel1{
+    min-height: 100px;
+    background-color: rgb(131, 204, 252);
+    border-radius: 15px;    /*runde Ecken*/
+    margin-bottom: 10px;    /*Abstand nach unten*/
+    display: flex;          /*ermöglicht % angaben für Aufteilung eines panels*/
+}
+
+.stichpicture{
+    background-color: rgba(29, 5, 245, 0.747);
+    min-height: 100%;
+    width: 15%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    display: flex;
+    justify-content: center;  /* horizontal zentrieren */
+    align-items: center;      /* vertikal zentrieren */
+}
+
+.kleidungsimage{
+    max-height: 90%;
+    max-width: 90%;
+    border-radius: 15px;
+}
+
+.stichpanel h3 {
+  margin: 0;
+}
+.stichpanel{
+    /* panel */
+    background-color: rgb(2, 147, 243);
+    min-height: 100%;
+    width: 85%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 100px;
+   
+    /* Überschrift */
+    padding-left: 1%;
+    padding-top: 0.5%;
+    
+}
+
+

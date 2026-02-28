@@ -1,0 +1,43 @@
+.panel3{
+    min-height: 100px;
+    background-color: rgb(255, 150, 150);
+    border-radius: 15px;    /*runde Ecken*/
+    margin-bottom: 10px;    /*Abstand nach unten*/
+    display: flex;          /*ermöglicht % angaben für Aufteilung eines panels*/
+}
+
+.kleidungspicture{
+    background-color: rgb(107, 10, 10);
+    max-height: 100%;
+    width: 15%;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    display: flex;
+    justify-content: center;  /* horizontal zentrieren */
+    align-items: center;      /* vertikal zentrieren */
+}
+
+.kleidungsimage{
+    max-height: 90%;
+    max-width: 90%;
+    border-radius: 15px;
+}
+
+.kleidungspanel h3 {
+  margin: 0;
+}
+.kleidungspanel{
+    /* panel */
+    background-color: rgb(185, 45, 45);
+    min-height: 100%;
+    width: 85%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 100px;
+   
+    /* Überschrift */
+    padding-left: 1%;
+    padding-top: 0.5%;
+    
+}
+
+

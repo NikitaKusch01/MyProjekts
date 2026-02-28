@@ -1,0 +1,16 @@
+body {
+    /*hintergrund*/
+    background-color: black;
+
+    /*super hintergrund bild
+    background-image: url("/assets/pictures/shikonoko.png");
+    background-size: cover;
+    background-position: center 0%;
+    background-repeat: no-repeat;*/
+}
+
+.maschenimage{
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 15px;
+}

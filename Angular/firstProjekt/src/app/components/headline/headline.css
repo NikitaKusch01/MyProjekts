@@ -1,0 +1,14 @@
+.headline h1{
+    margin:0;
+}
+
+.headline{
+    min-height: 50px;
+    border-radius: 15px;
+    
+    background-color: rgb(220, 200, 240);
+
+    display: flex;              /* aktivieren */
+    justify-content: center;    /* horizontal */
+    align-items: center;        /* vertikal */
+}
